@@ -14,7 +14,7 @@ export default function Today() {
     [tasks, today]
   );
   return (
-    <View style={{ flex: 1, padding: 16, backgroundColor: '#f6f7f9' }}>
+    <View style={{ marginTop: 40, flex: 1, padding: 16, backgroundColor: '#f6f7f9' }}>
       <View style={{ flexDirection: 'row', justifyContent: 'space-between', marginBottom: 12 }}>
         <Text style={{ fontSize: 22, fontWeight: '700' }}>Today</Text>
         <Pressable onPress={() => setShowAdd(true)}><Text style={{ fontSize: 16 }}>＋ Add</Text></Pressable>
